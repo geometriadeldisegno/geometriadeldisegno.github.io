@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  LA GEOMETRIA DEL DISEGNO : page d'accueil du site italien
+  Adresse : https://geometriadeldisegno.github.io/
+  ------------------------------------------------------------
+  À quoi sert ce fichier : c'est la page d'accueil, entière (textes et
+  mise en forme). Elle ne dépend d'aucun serveur extérieur.
+  - Images : dossier « immagini ». La cour est en perspective exacte ; elle
+    existe en deux tailles (.webp) et en .jpg pour les vieux navigateurs.
+  - Police : EB Garamond (libre), dossier « font ».
+  - Pour changer un texte : chercher la phrase plus bas, entre <body> et </body>.
+  - Pour changer une couleur : les cinq lignes qui suivent « :root ».
+  - Après chaque modification sur GitHub : « Commit changes », puis attendre
+    une ou deux minutes avant de recharger la page.
+  ============================================================
+-->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La geometria del disegno | Alberti e la prospettiva</title>
+<meta name="description" content="Come si disegna un pavimento, una figura, una scena intera senza sbagliare? Dalla costruzione di Alberti alla geometria proiettiva, passo dopo passo.">
+<style>
+@font-face{font-family:"EB Garamond";src:url(font/eb-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(font/eb-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(font/eb-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --pietra:#f5eee0;     /* fond : pierre claire */
+  --crema:#e4d6ba;      /* marbre crème */
+  --ardesia:#37414b;    /* marbre ardoise, textes */
+  --cotto:#a34a35;      /* marbre rouge, liens */
+  --ombra:#625c50;      /* textes secondaires */
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pietra);color:var(--ardesia);font:400 1.4rem/1.55 "EB Garamond",Palatino,"Palatino Linotype",Georgia,serif}
+header{text-align:center;padding:clamp(1.6rem,4vw,2.8rem) 1.2rem clamp(1.3rem,3vw,2rem)}
+h1{margin:0;font-weight:500;font-size:clamp(2.3rem,6.2vw,4.4rem);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.motto{margin:.55rem 0 0;font-style:italic;font-size:clamp(1.35rem,2.6vw,1.85rem);line-height:1.3;color:var(--cotto)}
+.cortile img{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:72vh;object-fit:cover;object-position:50% 78%}
+main{max-width:35rem;margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1.4rem}
+main p{margin:0}
+footer{border-top:1px solid var(--crema);padding:1.8rem 1.4rem 2.4rem;text-align:center;font-size:1.15rem;color:var(--ombra)}
+footer p{margin:.25rem 0}
+a{color:var(--cotto);text-underline-offset:.18em}
+a:focus-visible{outline:3px solid var(--cotto);outline-offset:3px}
+@media(max-width:600px){.cortile img{aspect-ratio:5/4}body{font-size:1.3rem}}
+</style>
+</head>
+<body>
+<header>
+  <h1>La geometria del disegno</h1>
+  <p class="motto">La bellezza ha una geometria</p>
+</header>
+<picture class="cortile">
+  <source type="image/webp" srcset="immagini/cortile-1100.webp 1100w, immagini/cortile-1920.webp 1920w" sizes="(max-width:600px) 140vw, 100vw">
+  <img src="immagini/cortile-1600.jpg" width="1600" height="900" alt="Un cortile rinascimentale con portici e un pavimento a scacchi di marmo, disegnato in prospettiva centrale.">
+</picture>
+<main>
+  <p>Come si disegna un pavimento, una figura, una scena intera senza sbagliare? Partiamo dalla costruzione di Alberti, con una riga e qualche frazione. Passo dopo passo, ci porterà alla geometria proiettiva.</p>
+</main>
+<footer>
+  <p>Sémi Abdelmoula</p>
+  <p>In francese: <a href="https://semi-abdelmoula.com" lang="fr">semi-abdelmoula.com</a></p>
+  <p>In inglese: <a href="https://semi-abdelmoula.github.io" lang="en">Vanishing Point</a></p>
+</footer>
+</body>
+</html>
