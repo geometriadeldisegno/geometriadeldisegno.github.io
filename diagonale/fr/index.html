@@ -9,6 +9,8 @@
   le dossier au-dessus (diagonale/index.html). Corriger les deux ensemble. Aucun lien n'y mène depuis
   l'accueil, et la ligne « robots » demande à Google de ne pas l'afficher.
   Le jour de la publication : supprimer cette ligne « robots ».
+  - En haut : l'avant-propos. Dessous, en « annexe » : la démonstration,
+    gardée telle quelle en attendant de décider du plan de l'article.
   - Méthode « figure de proue » : chaque « volet » contient une figure qui
     reste fixe en haut de l'écran et un texte qui glisse dessous.
   - Les figures sont des dessins SVG calculés avec f = 180, h = 200,
@@ -38,6 +40,8 @@ h1{margin:.6rem 0 0;font-weight:500;font-size:clamp(2rem,6vw,3.2rem);line-height
 h2{margin:2.2rem 0 .8rem;font-weight:500;font-size:1.75rem;line-height:1.2;color:var(--cotto)}
 nav{border-top:1px solid var(--crema);margin-top:1.2rem;padding-top:.8rem}nav h2{margin:0 0 .3rem;font-size:1.4rem}nav ol{margin:0;padding-left:1.5rem}
 .testo h2{scroll-margin-top:calc(min(42vh,51vw) + 2rem)}
+.premessa{margin-top:1.4rem;padding-top:.2rem;border-top:1px solid var(--crema)}.premessa h2{margin-top:1.2rem}
+.annexe{margin:2.4rem 0 .4rem;padding-top:1.4rem;border-top:4px double var(--cotto)}
 h3{margin:1.8rem 0 .5rem;font-weight:500;font-size:1.4rem;line-height:1.3}
 p,ul{margin:0 0 1rem} ul{padding-left:1.3rem} li{margin:.35rem 0} b,strong{font-weight:500}
 .bozza{color:var(--ombra);font-style:italic;margin:.5rem 0 0}
@@ -63,7 +67,15 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <header>
   <a href="../../" lang="it">La geometria del disegno</a> · <a href="../" lang="it">Versione italiana</a>
   <h1>Un dessin est-il une vision de la réalité ?</h1>
-  <p class="bozza">Brouillon de relecture. Avant-propos et quatre carreaux à venir.</p>
+  <p class="bozza">Brouillon de relecture. L’organisation de la page reste à décider.</p>
+<section class="premessa">
+<h2>Avant-propos</h2>
+<p>Les traités de perspective apprennent au peintre à passer de la réalité au dessin. Alberti, dans le <i>De pictura</i>, imagine une pyramide dont la pointe est dans l’œil et dont le tableau est une coupe. Il insiste sur la place de cette pointe. Il donne aussi un moyen de contrôler un carrelage dessiné&nbsp;: une même droite doit traverser plusieurs carreaux par leurs diagonales.</p>
+<p>Nous ferons ici le chemin inverse. Le dessin est devant nous, la scène a disparu. Que peut-il encore nous en dire&nbsp;? Un dessin de carrelage peut être agréable à regarder et mentir pourtant&nbsp;: il ne correspond alors à aucun carrelage réel. S’il dit vrai, il garde la trace de l’endroit où se tenait l’œil.</p>
+<p>Pour le faire parler, remplaçons l’œil par un flambeau. Comme au théâtre d’ombres, les traits du dessin arrêtent la lumière, et leur ombre se pose sur le sol. Cette ombre est le carrelage que le dessin représente.</p>
+<p>Commençons par un seul carreau. Sur le dessin, c’est un trapèze. Représente-t-il un carré, et vu d’où&nbsp;? Il suffira de prolonger une diagonale pour le savoir. Nous démontrerons ensuite pourquoi.</p>
+</section>
+<h2 class="annexe">Annexe&nbsp;: la démonstration en chantier</h2>
   <nav aria-label="Sommaire"><h2>Sommaire</h2><ol><li><a href="#p1">Le cadre</a></li><li><a href="#p2">Du dessin au sol</a></li><li><a href="#p3">Le trapèze</a></li><li><a href="#p4">L’ombre au flambeau du trapèze</a></li><li><a href="#p5">À quelle condition est-ce un carré ?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>
 </header>
 <main>

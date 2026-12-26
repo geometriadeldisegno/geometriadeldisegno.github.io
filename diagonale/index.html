@@ -9,6 +9,8 @@
   le dossier « fr ». Corriger les deux ensemble. Aucun lien n'y mène depuis
   l'accueil, et la ligne « robots » demande à Google de ne pas l'afficher.
   Le jour de la publication : supprimer cette ligne « robots ».
+  - En haut : l'avant-propos. Dessous, en « annexe » : la démonstration,
+    gardée telle quelle en attendant de décider du plan de l'article.
   - Méthode « figure de proue » : chaque « volet » contient une figure qui
     reste fixe en haut de l'écran et un texte qui glisse dessous.
   - Les figures sont des dessins SVG calculés avec f = 180, h = 200,
@@ -38,6 +40,8 @@ h1{margin:.6rem 0 0;font-weight:500;font-size:clamp(2rem,6vw,3.2rem);line-height
 h2{margin:2.2rem 0 .8rem;font-weight:500;font-size:1.75rem;line-height:1.2;color:var(--cotto)}
 nav{border-top:1px solid var(--crema);margin-top:1.2rem;padding-top:.8rem}nav h2{margin:0 0 .3rem;font-size:1.4rem}nav ol{margin:0;padding-left:1.5rem}
 .testo h2{scroll-margin-top:calc(min(42vh,51vw) + 2rem)}
+.premessa{margin-top:1.4rem;padding-top:.2rem;border-top:1px solid var(--crema)}.premessa h2{margin-top:1.2rem}
+.annexe{margin:2.4rem 0 .4rem;padding-top:1.4rem;border-top:4px double var(--cotto)}
 h3{margin:1.8rem 0 .5rem;font-weight:500;font-size:1.4rem;line-height:1.3}
 p,ul{margin:0 0 1rem} ul{padding-left:1.3rem} li{margin:.35rem 0} b,strong{font-weight:500}
 .bozza{color:var(--ombra);font-style:italic;margin:.5rem 0 0}
@@ -63,7 +67,15 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <header>
   <a href="../">La geometria del disegno</a> · <a href="fr/" lang="fr">Version française</a>
   <h1>Un disegno è una visione della realtà?</h1>
-  <p class="bozza">Bozza in rilettura. Mancano ancora la premessa e le quattro piastrelle.</p>
+  <p class="bozza">Bozza in rilettura. L’organizzazione della pagina è ancora da decidere.</p>
+<section class="premessa">
+<h2>Premessa</h2>
+<p>I trattati di prospettiva insegnano al pittore a passare dalla realtà al disegno. Alberti, nel <i>De pictura</i>, immagina una piramide che ha il vertice nell’occhio e di cui il quadro è una sezione. Insiste sulla posizione di questo vertice. Dà anche un modo per controllare il disegno di un pavimento: una stessa retta deve attraversare più piastrelle lungo le loro diagonali.</p>
+<p>Qui faremo il cammino inverso. Il disegno è davanti a noi, la scena è scomparsa. Che cosa può ancora dirci? Il disegno di un pavimento può essere piacevole da guardare e tuttavia mentire: in tal caso non corrisponde a nessun pavimento reale. Se dice il vero, conserva la traccia del punto in cui si trovava l’occhio.</p>
+<p>Per farlo parlare, mettiamo una fiaccola al posto dell’occhio. Come nel teatro delle ombre, i tratti del disegno fermano la luce e la loro ombra si posa sul suolo. Quest’ombra è il pavimento che il disegno rappresenta.</p>
+<p>Cominciamo da una sola piastrella. Nel disegno è un trapezio. Rappresenta un quadrato, e visto da dove? Per saperlo basterà prolungare una diagonale. Poi dimostreremo perché.</p>
+</section>
+<h2 class="annexe">Appendice: la dimostrazione in cantiere</h2>
   <nav aria-label="Sommario"><h2>Sommario</h2><ol><li><a href="#p1">Il quadro, il suolo, l’occhio</a></li><li><a href="#p2">Dal disegno al suolo</a></li><li><a href="#p3">Il trapezio</a></li><li><a href="#p4">L’ombra del trapezio al lume di fiaccola</a></li><li><a href="#p5">A quale condizione è un quadrato?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>
 </header>
 <main>
