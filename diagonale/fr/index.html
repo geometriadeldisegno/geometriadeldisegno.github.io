@@ -25,7 +25,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Un dessin est-il une vision de la réalité ? (brouillon)</title>
+<title>Du dessin à une réalité possible (brouillon)</title>
 <link rel="stylesheet" href="../../katex/katex.min.css">
 <style>
 @font-face{font-family:"EB Garamond";src:url(../../font/eb-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -44,6 +44,7 @@ nav{border-top:1px solid var(--crema);margin-top:1.2rem;padding-top:.8rem}nav h2
 .annexe{margin:2.4rem 0 .4rem;padding-top:1.4rem;border-top:4px double var(--cotto)}
 h3{margin:1.8rem 0 .5rem;font-weight:500;font-size:1.4rem;line-height:1.3}
 p,ul{margin:0 0 1rem} ul{padding-left:1.3rem} li{margin:.35rem 0} b,strong{font-weight:500}
+.obiettivo{margin:1rem 0 .8rem;padding-left:1rem;border-left:4px double var(--cotto)}
 .bozza{color:var(--ombra);font-style:italic;margin:.5rem 0 0}
 figure{position:sticky;top:0;z-index:2;margin:0 -1.2rem;padding:.4rem 1.2rem;background:#fffaf0;border-bottom:2px solid var(--crema);text-align:center}
 figure svg{display:block;width:100%;height:auto;max-height:42vh;margin:0 auto}
@@ -66,7 +67,8 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <body>
 <header>
   <a href="../../" lang="it">La geometria del disegno</a> · <a href="../" lang="it">Versione italiana</a>
-  <h1>Un dessin est-il une vision de la réalité ?</h1>
+  <h1>Du dessin à une réalité possible</h1>
+  <p class="obiettivo">À partir d’un carrelage dessiné, savoir s’il existe un carrelage réel qui lui corresponde. Si oui, retrouver la place de l’œil&nbsp;: le point du tableau qui lui fait face, sa distance au tableau et sa hauteur au-dessus du sol, comptée en carreaux. La méthode s’appuie sur un contrôle donné par Alberti dans le <i>De pictura</i>, en 1435&nbsp;: l’alignement des diagonales.</p>
   <p class="bozza">Brouillon de relecture. L’organisation de la page reste à décider.</p>
 <section class="premessa">
 <h2>Avant-propos</h2>
@@ -74,7 +76,7 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <p>Dans le <i>De pictura</i>, Alberti enseigne au peintre comment passer de la scène au dessin. Il imagine des rayons visuels qui relient l’œil à chaque point de la surface regardée, ici un carrelage. Ensemble, ils forment une pyramide visuelle, dont l’œil est le sommet et le carrelage la base. Le tableau coupe ces rayons, et les points d’intersection forment le dessin. Nous emprunterons le chemin inverse&nbsp;: partir du dessin pour retrouver la scène qui a pu le produire, mais aussi déterminer la position de l’œil depuis laquelle elle a été représentée.</p>
 <p>Imaginons maintenant que les traits du dessin soient peints avec une couleur opaque sur un tableau transparent, et remplaçons l’œil par une source lumineuse ponctuelle&nbsp;: un flambeau, par exemple. Les traits projettent leurs ombres sur le sol. Ces ombres dessinent-elles un vrai carrelage, fait de carrés égaux et contigus&nbsp;?</p>
 <p>Pourquoi commencer par un carrelage, plutôt que par un cube ou un cercle&nbsp;? Parce qu’il est la carte du sol&nbsp;: ses lignes horizontales marquent la profondeur, et le peintre y dispose les différents plans de sa composition. Il donne aussi la taille de ce qu’on y pose. Un personnage dont les yeux sont à la même hauteur que ceux de l’observateur garde les yeux sur une même horizontale du dessin, qu’il soit proche ou lointain&nbsp;; plus il s’éloigne, plus ses pieds s’en rapprochent. Enfin, la répétition d’un même carreau révèle des erreurs qu’un carreau isolé ne montrerait pas.</p>
-<p>Un dessin peut en effet sembler présenter des proportions justes et un graphisme parfaitement vraisemblable, sans correspondre pour autant à aucun carrelage réel. Alberti indique un signe pour en juger&nbsp;: les diagonales de plusieurs carreaux, joints coin à coin, doivent se trouver sur une même droite. Il l’énonce sans en donner la raison. Nous présenterons d’abord les résultats en langage courant, puis nous en établirons les fondements géométriques. Le lecteur saura alors retrouver, à partir du seul dessin, la position de l’œil et un carrelage dont ce dessin est l’image.</p>
+<p>Un dessin peut en effet sembler présenter des proportions justes et un graphisme parfaitement vraisemblable, sans correspondre pour autant à aucun carrelage réel. Alberti indique un contrôle&nbsp;: les diagonales de plusieurs carreaux, joints coin à coin, doivent se trouver sur une même droite. Il l’énonce sans en donner la raison. Nous présenterons d’abord les résultats en langage courant, puis nous en établirons les fondements géométriques. Le lecteur saura alors retrouver, à partir du seul dessin, la position de l’œil et un carrelage dont ce dessin est l’image.</p>
 <h2>Les résultats</h2>
 <p>Dans tout ce qui suit, le tableau est vertical, le sol est horizontal et l’œil est au-dessus du sol.</p>
 <h3>Un carreau</h3>
@@ -84,7 +86,7 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <p><i>Le voisin de droite.</i> Prolongeons vers la droite les deux bases du premier carreau. Au compas, reportons sur chacune sa propre longueur, puis joignons les deux points obtenus. Le côté ainsi tracé, prolongé, passe lui aussi par C.</p>
 <p><i>Le voisin du dessus.</i> Il est posé sur le premier carreau. Ses côtés non horizontaux partent des coins du haut de celui-ci et visent C. Il reste à trouver sa hauteur. Prolongeons la diagonale du premier carreau, de son coin en bas à gauche vers son coin en haut à droite. Elle rencontre en un point le côté de droite du voisin de droite, prolongé vers C. L’horizontale qui passe par ce point porte la base du haut du voisin du dessus.</p>
 <p>On recommence à partir de chaque nouveau carreau, et tout le carrelage apparaît. Un dessin qui respecte ces deux règles représente un carrelage de carrés égaux, vus depuis une même position de l’œil. Un dessin formé de trapèzes à bases horizontales, mais qui ne respecte pas ces deux règles, n’en représente aucun.</p>
-<p>La droite qui porte la diagonale du premier carreau porte alors les diagonales de tous les carreaux qu’elle traverse&nbsp;: c’est le signe indiqué par Alberti.</p>
+<p>La droite qui porte la diagonale du premier carreau porte alors les diagonales de tous les carreaux qu’elle traverse&nbsp;: c’est le contrôle indiqué par Alberti.</p>
 </section>
 <h2 class="annexe">Annexe&nbsp;: la démonstration en chantier</h2>
   <nav aria-label="Sommaire"><h2>Sommaire</h2><ol><li><a href="#p1">Le cadre</a></li><li><a href="#p2">Du dessin au sol</a></li><li><a href="#p3">Le trapèze</a></li><li><a href="#p4">L’ombre au flambeau du trapèze</a></li><li><a href="#p5">À quelle condition est-ce un carré ?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>

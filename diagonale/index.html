@@ -25,7 +25,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Un disegno è una visione della realtà? (bozza)</title>
+<title>Dal disegno a una realtà possibile (bozza)</title>
 <link rel="stylesheet" href="../katex/katex.min.css">
 <style>
 @font-face{font-family:"EB Garamond";src:url(../font/eb-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -44,6 +44,7 @@ nav{border-top:1px solid var(--crema);margin-top:1.2rem;padding-top:.8rem}nav h2
 .annexe{margin:2.4rem 0 .4rem;padding-top:1.4rem;border-top:4px double var(--cotto)}
 h3{margin:1.8rem 0 .5rem;font-weight:500;font-size:1.4rem;line-height:1.3}
 p,ul{margin:0 0 1rem} ul{padding-left:1.3rem} li{margin:.35rem 0} b,strong{font-weight:500}
+.obiettivo{margin:1rem 0 .8rem;padding-left:1rem;border-left:4px double var(--cotto)}
 .bozza{color:var(--ombra);font-style:italic;margin:.5rem 0 0}
 figure{position:sticky;top:0;z-index:2;margin:0 -1.2rem;padding:.4rem 1.2rem;background:#fffaf0;border-bottom:2px solid var(--crema);text-align:center}
 figure svg{display:block;width:100%;height:auto;max-height:42vh;margin:0 auto}
@@ -66,7 +67,8 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <body>
 <header>
   <a href="../">La geometria del disegno</a> · <a href="fr/" lang="fr">Version française</a>
-  <h1>Un disegno è una visione della realtà?</h1>
+  <h1>Dal disegno a una realtà possibile</h1>
+  <p class="obiettivo">A partire da un pavimento disegnato, sapere se esiste un pavimento reale che gli corrisponda. In caso affermativo, ritrovare la posizione dell’occhio: il punto del quadro che gli sta di fronte, la sua distanza dal quadro e la sua altezza dal suolo, contata in piastrelle. Il metodo si basa su un controllo indicato da Alberti nel <i>De pictura</i>, nel 1435: l’allineamento delle diagonali.</p>
   <p class="bozza">Bozza in rilettura. L’organizzazione della pagina è ancora da decidere.</p>
 <section class="premessa">
 <h2>Premessa</h2>
@@ -74,7 +76,7 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <p>Nel <i>De pictura</i>, Alberti insegna al pittore come passare dalla scena al disegno. Immagina dei raggi visivi che uniscono l’occhio a ogni punto della superficie osservata, qui un pavimento. Insieme formano una piramide visiva, di cui l’occhio è il vertice e il pavimento la base. Il quadro taglia questi raggi, e i punti d’intersezione formano il disegno. Noi seguiremo il cammino inverso: partire dal disegno per ritrovare la scena che può averlo prodotto, ma anche determinare la posizione dell’occhio da cui è stata rappresentata.</p>
 <p>Immaginiamo ora che i tratti del disegno siano dipinti con un colore opaco su un quadro trasparente, e sostituiamo l’occhio con una sorgente luminosa puntiforme: una fiaccola, per esempio. I tratti proiettano le loro ombre sul suolo. Queste ombre disegnano un vero pavimento, fatto di quadrati uguali e contigui?</p>
 <p>Perché cominciare da un pavimento, e non da un cubo o da un cerchio? Perché è la mappa del suolo: le sue linee orizzontali segnano la profondità, e il pittore vi dispone i diversi piani della composizione. Il pavimento dà anche la misura di ciò che vi si posa. Un personaggio i cui occhi sono alla stessa altezza di quelli dell’osservatore mantiene gli occhi su una stessa orizzontale del disegno, vicino o lontano che sia; più si allontana, più i suoi piedi le si avvicinano. Infine, la ripetizione di una stessa piastrella rivela errori che una piastrella isolata non mostrerebbe.</p>
-<p>Un disegno può infatti sembrare ben proporzionato e del tutto verosimile, senza per questo corrispondere ad alcun pavimento reale. Alberti indica un segno per giudicarne: le diagonali di più piastrelle, unite vertice a vertice, devono trovarsi su una stessa retta. Lo enuncia senza darne la ragione. Presenteremo prima i risultati in un linguaggio semplice, poi ne stabiliremo i fondamenti geometrici. Il lettore saprà allora ritrovare, a partire dal solo disegno, la posizione dell’occhio e un pavimento di cui quel disegno è l’immagine.</p>
+<p>Un disegno può infatti sembrare ben proporzionato e del tutto verosimile, senza per questo corrispondere ad alcun pavimento reale. Alberti indica un controllo: le diagonali di più piastrelle, unite vertice a vertice, devono trovarsi su una stessa retta. Lo enuncia senza darne la ragione. Presenteremo prima i risultati in un linguaggio semplice, poi ne stabiliremo i fondamenti geometrici. Il lettore saprà allora ritrovare, a partire dal solo disegno, la posizione dell’occhio e un pavimento di cui quel disegno è l’immagine.</p>
 <h2>I risultati</h2>
 <p>In tutto ciò che segue, il quadro è verticale, il suolo è orizzontale e l’occhio è al di sopra del suolo.</p>
 <h3>Una piastrella</h3>
@@ -84,7 +86,7 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <p><i>La vicina di destra.</i> Prolunghiamo verso destra le due basi della prima piastrella. Con il compasso riportiamo su ciascuna la sua stessa lunghezza, poi uniamo i due punti ottenuti. Il lato così tracciato, prolungato, passa anch’esso per C.</p>
 <p><i>La vicina di sopra.</i> Poggia sulla prima piastrella. I suoi lati non orizzontali partono dai vertici superiori di questa e puntano verso C. Resta da trovare la sua altezza. Prolunghiamo la diagonale della prima piastrella, dal vertice in basso a sinistra verso il vertice in alto a destra. Essa incontra in un punto il lato destro della vicina di destra, prolungato verso C. Sull’orizzontale che passa per questo punto si trova la base superiore della vicina di sopra.</p>
 <p>Si ricomincia da ogni nuova piastrella, e appare l’intero pavimento. Un disegno che rispetta queste due regole rappresenta un pavimento di quadrati uguali, visti da una stessa posizione dell’occhio. Un disegno formato da trapezi con le basi orizzontali, ma che non rispetta queste due regole, non ne rappresenta nessuno.</p>
-<p>La retta su cui giace la diagonale della prima piastrella contiene allora le diagonali di tutte le piastrelle che attraversa: è il segno indicato da Alberti.</p>
+<p>La retta su cui giace la diagonale della prima piastrella contiene allora le diagonali di tutte le piastrelle che attraversa: è il controllo indicato da Alberti.</p>
 </section>
 <h2 class="annexe">Appendice: la dimostrazione in cantiere</h2>
   <nav aria-label="Sommario"><h2>Sommario</h2><ol><li><a href="#p1">Il quadro, il suolo, l’occhio</a></li><li><a href="#p2">Dal disegno al suolo</a></li><li><a href="#p3">Il trapezio</a></li><li><a href="#p4">L’ombra del trapezio al lume di fiaccola</a></li><li><a href="#p5">A quale condizione è un quadrato?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>
