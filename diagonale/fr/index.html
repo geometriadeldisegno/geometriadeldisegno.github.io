@@ -9,7 +9,7 @@
   le dossier au-dessus (diagonale/index.html). Corriger les deux ensemble. Aucun lien n'y mène depuis
   l'accueil, et la ligne « robots » demande à Google de ne pas l'afficher.
   Le jour de la publication : supprimer cette ligne « robots ».
-  - En haut : l'avant-propos. Dessous, en « annexe » : la démonstration,
+  - En haut : l'avant-propos, puis les résultats en langage courant. Dessous, en « annexe » : la démonstration,
     gardée telle quelle en attendant de décider du plan de l'article.
   - Méthode « figure de proue » : chaque « volet » contient une figure qui
     reste fixe en haut de l'écran et un texte qui glisse dessous.
@@ -71,11 +71,20 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <section class="premessa">
 <h2>Avant-propos</h2>
 <p>Un trapèze dessiné peut-il représenter un carré au sol&nbsp;?</p>
-<p>Dans le <i>De pictura</i>, Alberti enseigne au peintre comment passer de la scène au dessin. Il imagine une pyramide visuelle dont l’œil est le sommet et dont le tableau constitue une section. Nous emprunterons le chemin inverse&nbsp;: partir du dessin pour retrouver la scène qui a pu le produire, mais aussi déterminer la position de l’œil depuis laquelle elle a été représentée.</p>
-<p>Considérons un trapèze tracé dans le plan vertical du tableau. Ses deux bases sont horizontales, la plus grande en bas, et ses deux autres côtés se coupent lorsqu’on les prolonge. Peut-il être l’image d’un carré posé au sol&nbsp;?</p>
-<p>Pour le découvrir, imaginons que nous remplacions l’observateur par une source lumineuse ponctuelle placée à la position de son œil&nbsp;: un flambeau, par exemple. Les traits du dessin arrêtent la lumière&nbsp;; leurs ombres se projettent sur le sol et y dessinent les contours d’un carreau.</p>
-<p>Pour un seul carreau, la réponse est oui. Sa diagonale permet même de déterminer où placer la source lumineuse, et donc l’œil de l’observateur. Avec plusieurs carreaux, tout change. Un dessin peut sembler présenter des proportions justes et un graphisme parfaitement vraisemblable, sans correspondre pour autant à aucun carrelage réel.</p>
-<p>Alberti avait déjà proposé un moyen de contrôler la construction du carrelage à l’aide des diagonales. Nous allons voir pourquoi il fonctionne.</p>
+<p>Dans le <i>De pictura</i>, Alberti enseigne au peintre comment passer de la scène au dessin. Il imagine des rayons visuels qui relient l’œil à chaque point de la surface regardée, ici un carrelage. Ensemble, ils forment une pyramide visuelle, dont l’œil est le sommet et le carrelage la base. Le tableau coupe ces rayons, et les points d’intersection forment le dessin. Nous emprunterons le chemin inverse&nbsp;: partir du dessin pour retrouver la scène qui a pu le produire, mais aussi déterminer la position de l’œil depuis laquelle elle a été représentée.</p>
+<p>Imaginons maintenant que les traits du dessin soient peints avec une couleur opaque sur un tableau transparent, et remplaçons l’œil par une source lumineuse ponctuelle&nbsp;: un flambeau, par exemple. Les traits projettent leurs ombres sur le sol. Ces ombres dessinent-elles un vrai carrelage, fait de carrés égaux et contigus&nbsp;?</p>
+<p>Pourquoi commencer par un carrelage, plutôt que par un cube ou un cercle&nbsp;? Parce qu’il est la carte du sol&nbsp;: ses lignes horizontales marquent la profondeur, et le peintre y dispose les différents plans de sa composition. Il donne aussi la taille de ce qu’on y pose. Un personnage dont les yeux sont à la même hauteur que ceux de l’observateur garde les yeux sur une même horizontale du dessin, qu’il soit proche ou lointain&nbsp;; plus il s’éloigne, plus ses pieds s’en rapprochent. Enfin, la répétition d’un même carreau révèle des erreurs qu’un carreau isolé ne montrerait pas.</p>
+<p>Un dessin peut en effet sembler présenter des proportions justes et un graphisme parfaitement vraisemblable, sans correspondre pour autant à aucun carrelage réel. Alberti indique un signe pour en juger&nbsp;: les diagonales de plusieurs carreaux, joints coin à coin, doivent se trouver sur une même droite. Il l’énonce sans en donner la raison. Nous présenterons d’abord les résultats en langage courant, puis nous en établirons les fondements géométriques. Le lecteur saura alors retrouver, à partir du seul dessin, la position de l’œil et un carrelage dont ce dessin est l’image.</p>
+<h2>Les résultats</h2>
+<p>Dans tout ce qui suit, le tableau est vertical, le sol est horizontal et l’œil est au-dessus du sol.</p>
+<h3>Un carreau</h3>
+<p>Traçons un trapèze, symétrique ou non, dont les deux bases sont horizontales, celle du bas étant strictement plus longue que celle du haut. Ce trapèze est l’image d’un carré posé au sol, dont deux côtés sont parallèles au tableau. Ses côtés non horizontaux, prolongés, se rencontrent en un point C&nbsp;: l’œil se trouve juste en face de ce point, sur la perpendiculaire au tableau. Sa diagonale, prolongée, rencontre en un point D l’horizontale qui passe par C&nbsp;: la distance CD est celle de l’œil au tableau.</p>
+<h3>Un carrelage</h3>
+<p>Partons de ce carreau, placé en bas à gauche. Deux règles suffisent pour dessiner tous les autres.</p>
+<p><i>Le voisin de droite.</i> Prolongeons vers la droite les deux bases du premier carreau. Au compas, reportons sur chacune sa propre longueur, puis joignons les deux points obtenus. Le côté ainsi tracé, prolongé, passe lui aussi par C.</p>
+<p><i>Le voisin du dessus.</i> Il est posé sur le premier carreau. Ses côtés non horizontaux partent des coins du haut de celui-ci et visent C. Il reste à trouver sa hauteur. Prolongeons la diagonale du premier carreau, de son coin en bas à gauche vers son coin en haut à droite. Elle rencontre en un point le côté de droite du voisin de droite, prolongé vers C. L’horizontale qui passe par ce point porte la base du haut du voisin du dessus.</p>
+<p>On recommence à partir de chaque nouveau carreau, et tout le carrelage apparaît. Un dessin qui respecte ces deux règles représente un carrelage de carrés égaux, vus depuis une même position de l’œil. Un dessin formé de trapèzes à bases horizontales, mais qui ne respecte pas ces deux règles, n’en représente aucun.</p>
+<p>La droite qui porte la diagonale du premier carreau porte alors les diagonales de tous les carreaux qu’elle traverse&nbsp;: c’est le signe indiqué par Alberti.</p>
 </section>
 <h2 class="annexe">Annexe&nbsp;: la démonstration en chantier</h2>
   <nav aria-label="Sommaire"><h2>Sommaire</h2><ol><li><a href="#p1">Le cadre</a></li><li><a href="#p2">Du dessin au sol</a></li><li><a href="#p3">Le trapèze</a></li><li><a href="#p4">L’ombre au flambeau du trapèze</a></li><li><a href="#p5">À quelle condition est-ce un carré ?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>

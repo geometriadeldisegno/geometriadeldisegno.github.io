@@ -9,7 +9,7 @@
   le dossier « fr ». Corriger les deux ensemble. Aucun lien n'y mène depuis
   l'accueil, et la ligne « robots » demande à Google de ne pas l'afficher.
   Le jour de la publication : supprimer cette ligne « robots ».
-  - En haut : l'avant-propos. Dessous, en « annexe » : la démonstration,
+  - En haut : l'avant-propos, puis les résultats en langage courant. Dessous, en « annexe » : la démonstration,
     gardée telle quelle en attendant de décider du plan de l'article.
   - Méthode « figure de proue » : chaque « volet » contient une figure qui
     reste fixe en haut de l'écran et un texte qui glisse dessous.
@@ -71,11 +71,20 @@ footer{border-top:1px solid var(--crema);padding-top:1.4rem;padding-bottom:2.4re
 <section class="premessa">
 <h2>Premessa</h2>
 <p>Un trapezio disegnato può rappresentare un quadrato sul suolo?</p>
-<p>Nel <i>De pictura</i>, Alberti insegna al pittore come passare dalla scena al disegno. Immagina una piramide visiva di cui l’occhio è il vertice e il quadro una sezione. Noi seguiremo il cammino inverso: partire dal disegno per ritrovare la scena che può averlo prodotto, ma anche determinare la posizione dell’occhio da cui è stata rappresentata.</p>
-<p>Consideriamo un trapezio tracciato nel piano verticale del quadro. Le due basi sono orizzontali, la maggiore in basso, e gli altri due lati, prolungati, si incontrano. Può essere l’immagine di un quadrato posato sul suolo?</p>
-<p>Per scoprirlo, immaginiamo di sostituire l’osservatore con una sorgente luminosa puntiforme, posta dove si trovava il suo occhio: una fiaccola, per esempio. I tratti del disegno fermano la luce; le loro ombre si proiettano sul suolo e vi disegnano i contorni di una piastrella.</p>
-<p>Per una sola piastrella la risposta è sì. La sua diagonale permette perfino di determinare dove collocare la sorgente luminosa, e quindi l’occhio dell’osservatore. Con più piastrelle cambia tutto. Un disegno può sembrare ben proporzionato e del tutto verosimile, senza per questo corrispondere ad alcun pavimento reale.</p>
-<p>Alberti aveva già proposto un modo per controllare la costruzione del pavimento con l’aiuto delle diagonali. Vedremo perché funziona.</p>
+<p>Nel <i>De pictura</i>, Alberti insegna al pittore come passare dalla scena al disegno. Immagina dei raggi visivi che uniscono l’occhio a ogni punto della superficie osservata, qui un pavimento. Insieme formano una piramide visiva, di cui l’occhio è il vertice e il pavimento la base. Il quadro taglia questi raggi, e i punti d’intersezione formano il disegno. Noi seguiremo il cammino inverso: partire dal disegno per ritrovare la scena che può averlo prodotto, ma anche determinare la posizione dell’occhio da cui è stata rappresentata.</p>
+<p>Immaginiamo ora che i tratti del disegno siano dipinti con un colore opaco su un quadro trasparente, e sostituiamo l’occhio con una sorgente luminosa puntiforme: una fiaccola, per esempio. I tratti proiettano le loro ombre sul suolo. Queste ombre disegnano un vero pavimento, fatto di quadrati uguali e contigui?</p>
+<p>Perché cominciare da un pavimento, e non da un cubo o da un cerchio? Perché è la mappa del suolo: le sue linee orizzontali segnano la profondità, e il pittore vi dispone i diversi piani della composizione. Il pavimento dà anche la misura di ciò che vi si posa. Un personaggio i cui occhi sono alla stessa altezza di quelli dell’osservatore mantiene gli occhi su una stessa orizzontale del disegno, vicino o lontano che sia; più si allontana, più i suoi piedi le si avvicinano. Infine, la ripetizione di una stessa piastrella rivela errori che una piastrella isolata non mostrerebbe.</p>
+<p>Un disegno può infatti sembrare ben proporzionato e del tutto verosimile, senza per questo corrispondere ad alcun pavimento reale. Alberti indica un segno per giudicarne: le diagonali di più piastrelle, unite vertice a vertice, devono trovarsi su una stessa retta. Lo enuncia senza darne la ragione. Presenteremo prima i risultati in un linguaggio semplice, poi ne stabiliremo i fondamenti geometrici. Il lettore saprà allora ritrovare, a partire dal solo disegno, la posizione dell’occhio e un pavimento di cui quel disegno è l’immagine.</p>
+<h2>I risultati</h2>
+<p>In tutto ciò che segue, il quadro è verticale, il suolo è orizzontale e l’occhio è al di sopra del suolo.</p>
+<h3>Una piastrella</h3>
+<p>Tracciamo un trapezio, simmetrico o no, con le due basi orizzontali, quella in basso strettamente più lunga di quella in alto. Questo trapezio è l’immagine di un quadrato posato sul suolo, con due lati paralleli al quadro. I suoi lati non orizzontali, prolungati, si incontrano in un punto C: l’occhio si trova proprio di fronte a questo punto, sulla perpendicolare al quadro. La sua diagonale, prolungata, incontra in un punto D l’orizzontale che passa per C: la distanza CD è quella dell’occhio dal quadro.</p>
+<h3>Un pavimento</h3>
+<p>Partiamo da questa piastrella, posta in basso a sinistra. Due regole bastano per disegnare tutte le altre.</p>
+<p><i>La vicina di destra.</i> Prolunghiamo verso destra le due basi della prima piastrella. Con il compasso riportiamo su ciascuna la sua stessa lunghezza, poi uniamo i due punti ottenuti. Il lato così tracciato, prolungato, passa anch’esso per C.</p>
+<p><i>La vicina di sopra.</i> Poggia sulla prima piastrella. I suoi lati non orizzontali partono dai vertici superiori di questa e puntano verso C. Resta da trovare la sua altezza. Prolunghiamo la diagonale della prima piastrella, dal vertice in basso a sinistra verso il vertice in alto a destra. Essa incontra in un punto il lato destro della vicina di destra, prolungato verso C. Sull’orizzontale che passa per questo punto si trova la base superiore della vicina di sopra.</p>
+<p>Si ricomincia da ogni nuova piastrella, e appare l’intero pavimento. Un disegno che rispetta queste due regole rappresenta un pavimento di quadrati uguali, visti da una stessa posizione dell’occhio. Un disegno formato da trapezi con le basi orizzontali, ma che non rispetta queste due regole, non ne rappresenta nessuno.</p>
+<p>La retta su cui giace la diagonale della prima piastrella contiene allora le diagonali di tutte le piastrelle che attraversa: è il segno indicato da Alberti.</p>
 </section>
 <h2 class="annexe">Appendice: la dimostrazione in cantiere</h2>
   <nav aria-label="Sommario"><h2>Sommario</h2><ol><li><a href="#p1">Il quadro, il suolo, l’occhio</a></li><li><a href="#p2">Dal disegno al suolo</a></li><li><a href="#p3">Il trapezio</a></li><li><a href="#p4">L’ombra del trapezio al lume di fiaccola</a></li><li><a href="#p5">A quale condizione è un quadrato?</a></li><li><a href="#p6">La diagonale</a></li></ol></nav>
